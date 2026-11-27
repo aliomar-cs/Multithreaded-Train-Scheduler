@@ -9,6 +9,7 @@ import random
 import sys
 
 DIRECTIONS = "eEwW"
+MIN_TIME = 0
 MAX_TIME = 20
 
 
@@ -26,8 +27,8 @@ def main():
 
     for _ in range(n):
         direction = random.choice(DIRECTIONS)
-        load_time = random.randint(0, MAX_TIME)
-        cross_time = random.randint(0, MAX_TIME)
+        load_time = random.randint(MIN_TIME, MAX_TIME)
+        cross_time = random.randint(MIN_TIME, MAX_TIME)
         print(f"{direction} {load_time} {cross_time}")
 
 
